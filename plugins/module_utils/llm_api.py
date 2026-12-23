@@ -247,27 +247,6 @@ class LlmApiClient(object):
                         base_url=self.base_url,
                     )
 
-            elif action == 'health':
-                resp = requests.get(
-                    f"{self.base_url}/health",
-                    headers=headers,
-                    verify=self.validate_certs,
-                    timeout=10,
-                )
-                if resp.status_code == 200:
-                    self.module.exit_json(
-                        changed=False,
-                        msg="vLLM API is healthy",
-                        status={"status": "ok"},
-                        base_url=self.base_url,
-                    )
-                else:
-                    self.module.fail_json(
-                        msg=f"vLLM API unhealthy, status code: "
-                        f"{resp.status_code}",
-                        base_url=self.base_url,
-                    )
-
             elif action == 'version':
                 resp = requests.get(
                     f"{self.base_url}/version",

@@ -107,19 +107,19 @@ To view this module documentation directly in your terminal or replicate the out
 
 ```shell
 $ ansible --version
-ansible [core 2.21.2]
+ansible [core 2.22.1]
   config file = None
   configured module search path = ['/Users/ljohnson/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
-  ansible python module location = /Users/ljohnson/.pyenv/versions/3.13.5/lib/python3.13/site-packages/ansible
-  ansible collection location = /var/folders/w6/3rcdpp211v5cxml6vg45ww3r0000gn/T/ansible_doc_2taz7dva
-  executable location = /Users/ljohnson/.pyenv/versions/3.13.5/bin/ansible
-  python version = 3.13.5 (main, Sep 18 2025, 19:11:35) [Clang 16.0.0 (clang-1600.0.26.6)] (/Users/ljohnson/.pyenv/versions/3.13.5/bin/python3.13)
+  ansible python module location = /Users/ljohnson/.cache/pre-commit/repos1djn_2u/py_env-python3.15/lib/python3.15/site-packages/ansible
+  ansible collection location = /var/folders/gb/pv6d12g14qq_xrc8xzwgtsgr0000gn/T/ansible_doc_k9ijj9xz
+  executable location = /Users/ljohnson/.cache/pre-commit/repos1djn_2u/py_env-python3.15/bin/ansible
+  python version = 3.15.3 (main, Dec  8 2026, 12:07:03) [Clang 21.0.0 (clang-2100.4.1.1)] (/Users/ljohnson/.cache/pre-commit/repos1djn_2u/py_env-python3.15/bin/python)
   jinja version = 3.1.6
-  pyyaml version = 6.0.3 (with libyaml v0.2.5)
+  pyyaml version = 6.0.5 (with libyaml v0.2.6)
 $ REPO_DIR="$( git rev-parse --show-toplevel )"
 cd ${REPO_DIR}
 $ env ANSIBLE_NOCOLOR=True ansible-doc -t module dettonville.llm.ollama_api | tee /Users/ljohnson/repos/ansible/ansible_collections/dettonville/llm/docs/ollama_api.md
-> MODULE dettonville.llm.ollama_api (/var/folders/w6/3rcdpp211v5cxml6vg45ww3r0000gn/T/ansible_doc_2taz7dva/ansible_collections/dettonville/llm/plugins/modules/ollama_api.py)
+> MODULE dettonville.llm.ollama_api (/var/folders/gb/pv6d12g14qq_xrc8xzwgtsgr0000gn/T/ansible_doc_k9ijj9xz/ansible_collections/dettonville/llm/plugins/modules/ollama_api.py)
 
   Manages Ollama models and checks service health using standard HTTP
   API endpoints.
